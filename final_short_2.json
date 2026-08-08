@@ -1,0 +1,76 @@
+{
+    "direction": "short",
+    "rules_set": [
+        {
+            "conditions": [
+                "symbol is 1",
+                "symbol is 6",
+                "symbol is 7",
+                "[body_to_tr] IS Very Low",
+                "[channel_pos_20] IS High",
+                "[rsi_hidden_div_flag] IS Negative (-1)",
+                "[upper_wick_to_tr] IS High",
+                "[mom_tl_break_bull_30] IS Inactive (0)"
+            ],
+            "tp": 3.68,
+            "sl": 1.58,
+            "capital_pct": 18
+        },
+        {
+            "conditions": [
+                "symbol is 10",
+                "[band_bb_percB_20_2] IS Weak Bullish",
+                "[cand_up_down_vol_ratio_20] IS Very Low",
+                "[dollar_vol_rel_20] IS Low",
+                "[range_compression_20_100] IS Very High",
+                "[return_skew_30] IS Strong Bearish"
+            ],
+            "tp": 10.5,
+            "sl": 1,
+            "capital_pct": 20
+        },
+        {
+            "conditions": [
+                "symbol is 1",
+                "symbol is 10",
+                "[downside_semivol_20] IS Medium",
+                "[drawdown_from_peak_60] IS Very High",
+                "[parkinson_vol_20] IS Very High",
+                "[sign_flip_rate_20] IS Very Low",
+                "[vol_ratio_20_100] IS Medium"
+            ],
+            "tp": 6.1,
+            "sl": 2,
+            "capital_pct": 25
+        },
+        {
+            "conditions": [
+                "symbol is 10",
+                "[band_bb_percB_20_2] IS Very Low",
+                "[dollar_vol_rel_20] IS Very Low",
+                "[downside_semivol_20] IS Very High",
+                "[range_compression_20_100] IS Medium",
+                "[roc_10] IS Very High",
+                "[rsi_centered_14] IS Very Low",
+                "[up_close_ratio_5] IS Inactive (0)",
+                "[vol_over_median20] IS Very Low"
+            ],
+            "tp": 3.77,
+            "sl": 2.82,
+            "capital_pct": 15
+        },
+        {
+            "conditions": [
+                "symbol is 1",
+                "[bb_width_rel_20] IS High",
+                "[body_signed_to_tr] IS Weak Bearish",
+                "[efficiency_ratio_20] IS Very High",
+                "[parkinson_vol_20] IS High",
+                "[return_skew_30] IS Bearish"
+            ],
+            "tp": 3.83,
+            "sl": 2.01,
+            "capital_pct": 15
+        }
+    ]
+}
